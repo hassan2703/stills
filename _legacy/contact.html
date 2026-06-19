@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Stills</title>
+  <meta name="description" content="Get in touch with Hassan Badawy for commissions, prints, or collaborations." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="index.html" class="wordmark">STILLS</a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav class="site-nav">
+      <a href="index.html">Work</a>
+      <a href="projects.html">Projects</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" class="is-active">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="contact">
+      <h1>Contact</h1>
+      <p class="contact-lead">For commissions, prints, or collaborations.</p>
+
+      <ul class="contact-list">
+        <li>
+          <span class="label">Email</span>
+          <a href="mailto:hassanayman98@hotmail.com">hassanayman98@hotmail.com</a>
+        </li>
+        <li>
+          <span class="label">Instagram</span>
+          <a href="https://instagram.com/hassanbadawy__" target="_blank" rel="noopener">@hassanbadawy__</a>
+        </li>
+        <li>
+          <span class="label">Studio</span>
+          <span>Cairo, EG</span>
+        </li>
+      </ul>
+
+      <!-- Inquiry Form -->
+      <div class="inquiry">
+        <span class="inquiry-label">Inquire</span>
+        <h2 class="inquiry-title">Send a message</h2>
+        <div class="inquiry-fields">
+          <input type="text"  id="inq-name"    placeholder="Your name"                              autocomplete="name"  />
+          <input type="email" id="inq-email"   placeholder="Your email"                             autocomplete="email" />
+          <input type="text"  id="inq-subject" placeholder="Subject — commission, print, collaboration…" />
+          <textarea           id="inq-message" placeholder="Tell me about your project or idea."></textarea>
+        </div>
+        <button class="inquiry-send" id="inq-send">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="1" y1="8" x2="15" y2="8"/><polyline points="9,2 15,8 9,14"/>
+          </svg>
+          Send inquiry
+        </button>
+        <p class="inquiry-status" id="inq-status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© <span id="year"></span> Hassan Badawy</span>
+    <span>Cairo, EG</span>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

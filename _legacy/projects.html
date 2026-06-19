@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — Stills</title>
+  <meta name="description" content="Hassan Badawy — series and bodies of photographic work." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="index.html" class="wordmark">STILLS</a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav class="site-nav">
+      <a href="index.html">Work</a>
+      <a href="projects.html" class="is-active">Projects</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-intro">
+      <h1>Projects</h1>
+      <p>Series and bodies of work. Click an album to view its frames.</p>
+    </section>
+
+    <!-- Album: Monochrome -->
+    <section class="album" data-album>
+      <button class="album-head" aria-expanded="false">
+        <h2>Monochrome</h2>
+        <span class="album-meta">Studies in shadow and contrast · 4 frames</span>
+      </button>
+      <div class="album-grid">
+        <figure class="frame"><img src="images/mono-01.jpg" alt="Monochrome 1" /></figure>
+        <figure class="frame"><img src="images/mono-02.jpg" alt="Monochrome 2" /></figure>
+        <figure class="frame"><img src="images/mono-03.jpg" alt="Monochrome 3" /></figure>
+        <figure class="frame"><img src="images/mono-04.jpg" alt="Monochrome 4" /></figure>
+      </div>
+    </section>
+
+    <!-- Album: Negative Space -->
+    <section class="album" data-album>
+      <button class="album-head" aria-expanded="false">
+        <h2>Negative Space</h2>
+        <span class="album-meta">Where the frame breathes · 3 frames</span>
+      </button>
+      <div class="album-grid">
+        <figure class="frame"><img src="images/neg-01.jpg" alt="Negative Space 1" /></figure>
+        <figure class="frame"><img src="images/neg-02.jpg" alt="Negative Space 2" /></figure>
+        <figure class="frame"><img src="images/neg-03.jpg" alt="Negative Space 3" /></figure>
+      </div>
+    </section>
+
+    <!-- Album: Fragments -->
+    <section class="album" data-album>
+      <button class="album-head" aria-expanded="false">
+        <h2>Fragments</h2>
+        <span class="album-meta">Detail as the whole · 3 frames</span>
+      </button>
+      <div class="album-grid">
+        <figure class="frame"><img src="images/frag-01.jpg" alt="Fragments 1" /></figure>
+        <figure class="frame"><img src="images/frag-02.jpg" alt="Fragments 2" /></figure>
+        <figure class="frame"><img src="images/frag-03.jpg" alt="Fragments 3" /></figure>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" aria-label="Close">×</button>
+    <img src="" alt="" />
+  </div>
+
+  <footer class="site-footer">
+    <span>© <span id="year"></span> Hassan Badawy</span>
+    <span>Cairo, EG</span>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
